@@ -1,8 +1,8 @@
 proxies:
   - name: "JP-home-1"
     type: openvpn
-    server: 219.100.37.1
-    port: 443
+    server: 218.131.41.95
+    port: 1545
     proto: tcp
     dev: tun
     ca: |
@@ -85,8 +85,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "JP-home-2"
     type: openvpn
-    server: 219.100.37.50
-    port: 443
+    server: 175.129.113.227
+    port: 1452
     proto: tcp
     dev: tun
     ca: |
@@ -169,9 +169,9 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "JP-home-3"
     type: openvpn
-    server: 221.71.128.44
-    port: 1735
-    proto: tcp
+    server: 59.138.139.69
+    port: 1781
+    proto: udp
     dev: tun
     ca: |
       -----BEGIN CERTIFICATE-----
@@ -253,8 +253,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "JP-home-4"
     type: openvpn
-    server: 219.100.37.163
-    port: 443
+    server: 126.163.155.88
+    port: 1646
     proto: tcp
     dev: tun
     ca: |
@@ -337,8 +337,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "JP-home-5"
     type: openvpn
-    server: 121.103.202.8
-    port: 1289
+    server: 59.138.123.178
+    port: 1460
     proto: tcp
     dev: tun
     ca: |
@@ -421,8 +421,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: "JP-home-6"
     type: openvpn
-    server: 219.100.37.99
-    port: 443
+    server: 180.199.135.155
+    port: 1517
     proto: tcp
     dev: tun
     ca: |
